@@ -13,7 +13,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10", "3.11", "3.12"]
+        # requirements.txt pins numpy==2.4.6, which requires Python >=3.11.
+        python-version: ["3.11", "3.12"]
 
     steps:
       - uses: actions/checkout@v4
